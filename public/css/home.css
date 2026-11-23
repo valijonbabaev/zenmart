@@ -1,0 +1,460 @@
+.home_page .event_frame{
+        position: relative;
+        margin-top: 90px;
+        width: 100%;
+        height: 632px;
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        background-image: url(../images/icons/event_bg.png);
+        background-size: cover;
+}
+
+.event_frame .container{
+    flex-direction: row;
+    justify-content: center;
+}
+
+.container .event_content_box{
+
+    width: 340px;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.event_content_box .event_title{
+color: rgba(255, 255, 255, 1);
+
+font-family: "Jost";
+font-style: Medium;
+font-size: 28px;
+font-weight: 500;
+line-height: 40px;
+}
+
+.event_content_box .timer_wrapper{
+display: flex;
+flex-direction: row;
+margin: 30px 0;
+}
+.timer_wrapper .timer_box{
+width: 82px;
+height: auto;
+display: flex;
+flex-direction: column;
+}
+
+.timer_box span{
+    font-family: "jost";
+    font-style: normal;
+    font-weight: 500;
+    font-size:16px;
+    line-height: 28px;
+    color: #ffffff;
+    text-transform: capitalize;
+
+}
+
+.timer_box strong{
+    font-family: "jost";
+    font-style: normal;
+    font-weight: 500;
+    font-size:28px;
+    line-height: 40px;
+    color: #ffffff;
+}
+.event_content_box a{
+
+    width:140px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-transform: capitalize;
+    background: #ffffff;
+    border: 1px solid #ffffff;
+    border-radius: 6px;
+    color: #041e42;
+    font-family: "jost";
+    font-style: normal;
+    font-weight: 500;
+    font-size:15px;
+    line-height: 22px;
+}
+
+
+.container .next_prev_box {
+    width: 30px;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    flex-shrink: 0;
+    color: #ffffff;
+}
+.container .next_prev_box img {
+    position: static; 
+}
+
+
+.container .event_product_wrapper{
+    width: 930px;
+    height: auto;
+     display: flex;
+     flex-direction: row;
+}
+.event_product_wrapper .event_product_boxes{
+    position: relative;
+    width:auto;
+    height: auto;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+.event_product_boxes .event_product_box{
+    width: 205px;
+    height: 392px;
+    margin-right: 8px;
+    display: flex;
+    flex-direction: column;
+    border-radius: 6px;
+    background: #ffffff;
+}
+.event_product_boxes .event_product_img{
+    width: 100%;
+    height: 220px;
+    
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* FOOTER */
+.footer_frame{
+    position: relative;
+    background:  rgba(255, 255, 255, 1);
+    width: 100%;
+    height: auto;
+    padding: 90px 0 20px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+.footer_frame .footer_contact_title{
+    color: rgba(4, 30, 66, 1);
+    margin-bottom: 30px;
+    font-family: "Jost";
+    font-style: Medium;
+    font-size: 18px;
+    font-weight: 500;
+    line-height: 26px;
+    letter-spacing: 0%;
+    text-align: left;
+    display: flex;
+}
+.footer_frame .container{
+    flex-direction: column;
+
+}
+.footer_frame .footer_top{
+    display: flex;
+    flex-direction: row;
+}
+.footer_frame .footer_top .footer_contact_main{
+    display: flex;
+    flex-direction: row;
+    margin-bottom: 30px;
+    
+}
+.footer_frame .footer_contact_main img{
+    width: 30px;
+    height: 30px;
+}
+.footer_frame .footer_contact_main div{
+    display: flex;
+    flex-direction: column;
+    margin-left: 30px;
+}
+.footer_frame .footer_contact_main div strong{
+    color: rgba(4, 30, 66, 1);
+
+    font-family: "Jost";
+    font-style: Medium;
+    font-size: 15px;
+    font-weight: 500;
+    line-height: 22px;
+    letter-spacing: 0%;
+    text-align: left;
+}
+.footer_frame .footer_contact_main div span{
+    margin-top: 10px;
+    color: rgba(4, 30, 66, 1);
+
+    font-family: "Jost";
+    font-style: Regular;
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 22px;
+    letter-spacing: 0%;
+    text-align: left;
+}
+.footer_frame .footer_support_box{
+    display: flex;
+    flex-direction: column;
+    margin-left: 30px;
+}
+.footer_support_box a{
+    color: rgba(4, 30, 66, 1);
+
+    font-family: "Jost";
+    font-style: Regular;
+    font-size: 14px;
+    font-weight: 400;
+    margin-bottom: 20px;
+}
+.footer_frame .footer_media_box{
+    margin-left: 60px;
+    display: flex;
+    flex-direction: column;
+
+}
+.footer_frame .footer_media_box .footer_media_main{
+    display: flex;
+    flex-direction: column;
+}
+.footer_frame .footer_media_main div{
+    display: flex;
+    flex-direction: row;
+}
+.footer_frame .footer_media_main div i{
+    margin-right:25px;
+}
+.footer_frame .footer_media_main .mobile_app_box{
+    margin-bottom: 25px;
+}
+.footer_frame .footer_media_main .mobile_app_box span{
+    color: rgba(4, 30, 66, 1);
+
+    font-family: "Jost";
+    font-style: Regular;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 15px;
+
+}
+.footer_frame .footer_media_main .mobile_app_box i{
+    margin-right: 20px;
+}
+
+.footer_frame .footer_media_main .cart_box img{
+    margin-right: 10px;
+}
+.footer_frame .footer_bottom{
+    margin-top: 90px;
+    display: flex;
+    flex-direction: row;
+    border-top: 1px solid #eaeaea;
+
+}
+.footer_frame .footer_bottom .footer_main{
+    margin-top: 30px;
+    display: flex;
+    flex-direction: row;
+
+}
+.footer_bottom .footer_main .footer_bottom_left{
+    display: flex;
+    flex-direction: row;
+    
+}
+.footer_bottom .footer_main .footer_bottom_left span{
+    
+    color: rgba(4, 30, 66, 1);
+
+    font-family: "Jost";
+    font-style: Regular;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 40px;
+}
+.footer_bottom .footer_bottom .footer_bottom_right{
+    display: flex;
+    flex-direction: row;
+}
+.footer_bottom .footer_bottom_right .footer_select_box{
+   display: flex;
+   flex-direction: row;
+    box-sizing: border-box;
+    border: 1px solid  rgb(234,234,234);
+    background: rgb (255 ,255 ,255);
+}
+.footer_bottom .footer_bottom_right .footer_select_box span{
+    .footer_frame{
+    position: relative;
+    background:  rgba(255, 255, 255, 1);
+    width: 100%;
+    height: auto;
+    padding: 90px 0 20px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+.footer_frame .footer_contact_title{
+    color: rgba(4, 30, 66, 1);
+    margin-bottom: 30px;
+    font-family: "Jost";
+    font-style: Medium;
+    font-size: 18px;
+    font-weight: 500;
+    line-height: 26px;
+    letter-spacing: 0%;
+    text-align: left;
+    display: flex;
+}
+.footer_frame .container{
+    flex-direction: column;
+
+}
+.footer_frame .footer_top{
+    display: flex;
+    flex-direction: row;
+}
+.footer_frame .footer_top .footer_contact_main{
+    display: flex;
+    flex-direction: row;
+    margin-bottom: 30px;
+    
+}
+.footer_frame .footer_contact_main img{
+    width: 30px;
+    height: 30px;
+}
+.footer_frame .footer_contact_main div{
+    display: flex;
+    flex-direction: column;
+    margin-left: 30px;
+}
+.footer_frame .footer_contact_main div strong{
+    color: rgba(4, 30, 66, 1);
+
+    font-family: "Jost";
+    font-style: Medium;
+    font-size: 15px;
+    font-weight: 500;
+    line-height: 22px;
+    letter-spacing: 0%;
+    text-align: left;
+}
+.footer_frame .footer_contact_main div span{
+    margin-top: 10px;
+    color: rgba(4, 30, 66, 1);
+
+    font-family: "Jost";
+    font-style: Regular;
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 22px;
+    letter-spacing: 0%;
+    text-align: left;
+}
+.footer_frame .footer_support_box{
+    display: flex;
+    flex-direction: column;
+    margin-left: 30px;
+}
+.footer_support_box a{
+    color: rgba(4, 30, 66, 1);
+
+    font-family: "Jost";
+    font-style: Regular;
+    font-size: 14px;
+    font-weight: 400;
+    margin-bottom: 20px;
+}
+.footer_frame .footer_media_box{
+    margin-left: 60px;
+    display: flex;
+    flex-direction: column;
+
+}
+.footer_frame .footer_media_box .footer_media_main{
+    display: flex;
+    flex-direction: column;
+}
+.footer_frame .footer_media_main div{
+    display: flex;
+    flex-direction: row;
+}
+.footer_frame .footer_media_main div i{
+    margin-right:25px;
+}
+.footer_frame .footer_media_main .mobile_app_box{
+    margin-bottom: 25px;
+}
+.footer_frame .footer_media_main .mobile_app_box span{
+    color: rgba(4, 30, 66, 1);
+
+    font-family: "Jost";
+    font-style: Regular;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 15px;
+
+}
+.footer_frame .footer_media_main .mobile_app_box i{
+    margin-right: 20px;
+}
+
+.footer_frame .footer_media_main .cart_box img{
+    margin-right: 10px;
+}
+.footer_frame .footer_bottom{
+    margin-top: 90px;
+    display: flex;
+    flex-direction: row;
+    border-top: 1px solid #eaeaea;
+
+}
+.footer_frame .footer_bottom .footer_main{
+    margin-top: 30px;
+    display: flex;
+    flex-direction: row;
+
+}
+.footer_bottom .footer_main .footer_bottom_left{
+    display: flex;
+    flex-direction: row;
+    
+}
+.footer_bottom .footer_main .footer_bottom_left span{
+    
+    color: rgba(4, 30, 66, 1);
+
+    font-family: "Jost";
+    font-style: Regular;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 40px;
+}
+.footer_bottom .footer_bottom .footer_bottom_right{
+    display: flex;
+    flex-direction: row;
+}
+.footer_bottom .footer_bottom_right .footer_select_box{
+    box-sizing: border-box;
+    border: 1px solid  rgb(234,234,234);
+    background: rgb (255 ,255 ,255);
+}
+
+.footer_bottom .footer_bottom_right span{
+     color: rgba(4, 30, 66, 1);
+
+    font-family: "Jost";
+    font-style: Regular;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 40px;
+}
