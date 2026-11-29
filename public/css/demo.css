@@ -14,7 +14,7 @@
 }
 
 * { box-sizing: border-box; }
-html { min-width: 320px; scroll-behavior: smooth; }
+html { min-width: 320px; scroll-behavior: smooth; overflow-x: clip; }
 body { margin: 0; font-size: 15px; line-height: 1.55; }
 button, input, select, textarea { font: inherit; }
 button, a { -webkit-tap-highlight-color: transparent; }
@@ -112,6 +112,7 @@ main { flex: 1; }
 .hero-copy .eyebrow { color: #ffd45e; }
 .hero h1 { text-transform: capitalize; }
 .hero p { color: rgb(255 255 255 / 88%); }
+.hero .hero-promo p { color: var(--muted); }
 .hero-promo { min-height: 156px; }
 .hero-promo:nth-child(2) { background: #f4f5f8; }
 .hero-promo img { flex: 0 0 82px; width: 82px; height: 82px; }
