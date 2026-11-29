@@ -68,7 +68,7 @@
     outline: none;
     color: rgba(98, 105, 116, 1);
     font-family: "Jost";
-    font-style: Regular;
+    font-style: normal;
     font-size: 15px;
     font-weight: 400;
     line-height: 22px;
@@ -90,7 +90,7 @@
     outline: none;
     color: rgba(98, 105, 116, 1);
     font-family: "Jost";
-    font-style: Regular;
+    font-style: normal;
     font-size: 15px;
     font-weight: 400;
     line-height: 22px;
@@ -146,7 +146,7 @@
 .navbar_frame .box_info_box span{
     color: rgba(255, 255, 255, 1);
     font-family: "Jost";
-    font-style: Regular;
+    font-style: normal;
     font-size: 15px;
     font-weight: 400;
     line-height: 22px;
@@ -156,7 +156,7 @@
 .navbar_frame .box_info_box strong{
     color: rgba(255, 255, 255, 1);
     font-family: "Jost";
-    font-style: Regular;
+    font-style: normal;
     font-size: 15px;
     font-weight: 400;
     line-height: 22px;
@@ -176,7 +176,7 @@
     justify-content: center;
     align-items: center;
     font-family: "Jost";
-    font-style: Bold;
+    font-style: normal;
     font-size: 15px;
     font-weight: 700;
     line-height: 22px;
@@ -211,7 +211,7 @@
     color: rgba(255, 255, 255, 1);
     margin-left: 10px;
     font-family: "Jost";
-    font-style: Medium;
+    font-style: normal;
     font-size: 16px;
     font-weight: 500;
     line-height: 28px;
@@ -225,7 +225,7 @@
 }
 .navbar_frame .navbar_route_menu a{
     font-family: "Jost";
-    font-style: Medium;
+    font-style: normal;
     font-size: 16px;
     font-weight: 500;
     color: #fff;
@@ -238,7 +238,7 @@
     margin-left: 10px;
     color: rgba(255, 255, 255, 1);
     font-family: "Jost";
-    font-style: Medium;
+    font-style: normal;
     font-size: 16px;
     font-weight: 500;
 
@@ -303,7 +303,7 @@
     margin-left: 30px;
     color: rgba(4, 30, 66, 1);
     font-family: "Jost";
-    font-style: Medium;
+    font-style: normal;
     font-size: 15px;
     font-weight: 500;
     line-height: 22px;
@@ -331,7 +331,7 @@
 .container .category_top span{
     color: rgba(4, 30, 66, 1);
     font-family: "Jost";
-    font-style: Medium;
+    font-style: normal;
     font-size: 28px;
     font-weight: 500;
     line-height: 40px;
@@ -374,7 +374,7 @@
         background: rgba(0, 83, 246, 1);
         color: rgba(255, 255, 255, 1);
         font-family: "Jost";
-        font-style: Medium;
+        font-style: normal;
         font-size: 15px;
         font-weight: 500;
         line-height: 22px;
@@ -393,7 +393,7 @@
      .container  .product_content_box .product_title{
         color: #626974;
         font-family: "Jost";
-        font-style: Medium;
+        font-style: normal;
         font-size: 13px;
         font-weight: 400;
         line-height: 22px;
@@ -405,7 +405,7 @@
     margin-top: 7px;
     color: rgba(4, 30, 66, 1);
     font-family: "Jost";
-    font-style: Medium;
+    font-style: normal;
     font-size: 16px;
     font-weight: 500;
     line-height: 28px;
@@ -440,7 +440,7 @@
 .container  .price_box strong{
     color: rgba(4, 30, 66, 1);
     font-family: "Jost";
-    font-style: Medium;
+    font-style: normal;
     font-size: 18px;
     font-weight: 500;
     line-height: 26px;
@@ -451,7 +451,7 @@
     color: rgba(98, 105, 116, 1);
     margin-left: 10px;
     font-family: "Jost";
-    font-style: Regular;
+    font-style: normal;
     font-size: 14px;
     font-weight: 400;
     line-height: 22px;
@@ -499,7 +499,7 @@
     border-radius: 6px;
     color: rgba(4, 30, 66, 1);
     font-family: "Jost";
-    font-style: Medium;
+    font-style: normal;
     font-size: 13px;
     font-weight: 500;
     line-height: 22px;
@@ -541,7 +541,7 @@
     background: rgba(255, 255, 255, 1);
     color: rgba(4, 30, 66, 1);
     font-family: "Jost";
-    font-style: Medium;
+    font-style: normal;
     font-size: 15px;
     font-weight: 500;
     line-height: 22px;
@@ -579,7 +579,7 @@
 .header_frame .box_left span{
     color: rgba(0, 83, 246, 1);
     font-family: "Jost";
-    font-style: Medium;
+    font-style: normal;
     font-size: 15px;
     font-weight: 500;
     line-height: 22px;
@@ -589,7 +589,7 @@
     margin: 10px 0;
     color: rgba(4, 30, 66, 1);
     font-family: "Jost";
-    font-style: Medium;
+    font-style: normal;
     font-size: 26px;
     font-weight: 500;
     line-height: 38px;
@@ -600,7 +600,7 @@
     color: rgba(4, 30, 66, 1);
 
     font-family: "Jost";
-    font-style: Medium;
+    font-style: normal;
     font-size: 15px;
     font-weight: 500;
     line-height: 22px;
@@ -654,7 +654,7 @@
 .service_frame .service_content span{
     color: rgba(4, 30, 66, 1);
     font-family: "Jost";
-    font-style: Medium;
+    font-style: normal;
     font-size: 16px;
     font-weight: 500;
     line-height: 28px;
@@ -664,7 +664,7 @@
 .service_frame .service_content p{
     color: rgba(98, 105, 116, 1);
     font-family: "Jost";
-    font-style: Regular;
+    font-style: normal;
     font-size: 15px;
     font-weight: 400;
     line-height: 22px;
@@ -828,7 +828,7 @@ transform: scale(1.05);
         background: rgba(0, 83, 246, 1);
         color: rgba(255, 255, 255, 1);
         font-family: "Jost";
-        font-style: Medium;
+        font-style: normal;
         font-size: 15px;
         font-weight: 500;
         line-height: 22px;
@@ -852,7 +852,7 @@ transform: scale(1.05);
      .selling_product_frame  .product_content_box .product_title{
         color: #626974;
         font-family: "Jost";
-        font-style: Medium;
+        font-style: normal;
         font-size: 13px;
         font-weight: 400;
         line-height: 22px;
@@ -864,7 +864,7 @@ transform: scale(1.05);
     margin-top: 7px;
     color: rgba(4, 30, 66, 1);
     font-family: "Jost";
-    font-style: Medium;
+    font-style: normal;
     font-size: 16px;
     font-weight: 500;
     line-height: 28px;
@@ -899,7 +899,7 @@ transform: scale(1.05);
   .selling_product_frame  .price_box strong{
     color: rgba(4, 30, 66, 1);
     font-family: "Jost";
-    font-style: Medium;
+    font-style: normal;
     font-size: 18px;
     font-weight: 500;
     line-height: 26px;
@@ -910,7 +910,7 @@ transform: scale(1.05);
     color: rgba(98, 105, 116, 1);
     margin-left: 10px;
     font-family: "Jost";
-    font-style: Regular;
+    font-style: normal;
     font-size: 14px;
     font-weight: 400;
     line-height: 22px;
@@ -1045,7 +1045,7 @@ flex-direction: row;
 
 .small_product_content strong{
      font-family: "Jost";
-    font-style: Medium;
+    font-style: normal;
     font-size: 16px;
     font-weight: 500;
     line-height: 28px;
@@ -1057,7 +1057,7 @@ flex-direction: row;
     color: rgba(98, 105, 116, 1);
 
     font-family: "Jost";
-    font-style: Regular;
+    font-style: normal;
     font-size: 13px;
     font-weight: 400;
     line-height: 22px;
@@ -1149,7 +1149,7 @@ flex-direction: row;
 color: rgba(255, 255, 255, 1);
 
 font-family: "Jost";
-font-style: Medium;
+font-style: normal;
 font-size: 28px;
 font-weight: 500;
 line-height: 40px;
@@ -1268,7 +1268,7 @@ flex-direction: column;
     color: rgba(4, 30, 66, 1);
     margin-bottom: 30px;
     font-family: "Jost";
-    font-style: Medium;
+    font-style: normal;
     font-size: 18px;
     font-weight: 500;
     line-height: 26px;
@@ -1303,7 +1303,7 @@ flex-direction: column;
     color: rgba(4, 30, 66, 1);
 
     font-family: "Jost";
-    font-style: Medium;
+    font-style: normal;
     font-size: 15px;
     font-weight: 500;
     line-height: 22px;
@@ -1315,7 +1315,7 @@ flex-direction: column;
     color: rgba(4, 30, 66, 1);
 
     font-family: "Jost";
-    font-style: Regular;
+    font-style: normal;
     font-size: 15px;
     font-weight: 400;
     line-height: 22px;
@@ -1331,7 +1331,7 @@ flex-direction: column;
     color: rgba(4, 30, 66, 1);
 
     font-family: "Jost";
-    font-style: Regular;
+    font-style: normal;
     font-size: 14px;
     font-weight: 400;
     margin-bottom: 20px;
@@ -1360,7 +1360,7 @@ flex-direction: column;
     color: rgba(4, 30, 66, 1);
 
     font-family: "Jost";
-    font-style: Regular;
+    font-style: normal;
     font-size: 14px;
     font-weight: 400;
     line-height: 15px;
@@ -1396,10 +1396,62 @@ flex-direction: column;
     color: rgba(4, 30, 66, 1);
 
     font-family: "Jost";
-    font-style: Regular;
+    font-style: normal;
     font-size: 14px;
     font-weight: 400;
     line-height: 40px;
+}
+
+/* Keep the original storefront fluid instead of forcing a 1320px canvas on smaller screens. */
+@media (max-width: 1399px) {
+    html, body { max-width: 100%; overflow-x: clip; }
+    .container, .navbar_frame .container, .header_frame .container, .footer_frame .container {
+        width: min(1320px, calc(100% - 48px));
+        max-width: 100%;
+    }
+    .navbar_frame .container { padding-inline: 0; }
+    .navbar_frame .navbar_top { gap: 22px; }
+    .navbar_frame .navbar_top .nav_search_frame { width: min(651px, 48vw); min-width: 280px; }
+    .navbar_frame .navbar_top .nav_top_menu { width: auto; flex: 1; min-width: 0; }
+    .navbar_frame .navbat_bott_menu_box .navbar_route_menu { width: auto; flex: 1; justify-content: center; gap: clamp(12px, 2vw, 30px); }
+    .navbar_frame .navbar_bott .sorting_menu { flex: 0 0 auto; }
+    .header_frame .container { gap: 20px; }
+    .header_frame .container .header_left { width: 67%; min-width: 0; }
+    .header_frame .container .header_right { width: 33%; min-width: 0; }
+    .container .event_product_wrapper { width: calc(100% - 380px); min-width: 0; }
+    .container .event_product_wrapper .small_product_box { width: 22%; min-width: 0; }
+    .container .product_box { width: calc((100% - 40px) / 3); min-width: 0; }
+}
+
+@media (max-width: 900px) {
+    .navbar_frame { height: auto; }
+    .navbar_frame .container { padding: 16px 0; gap: 14px; }
+    .navbar_frame .container .navbar_top { height: auto; flex-wrap: wrap; justify-content: center; }
+    .navbar_frame .navbar_top .nav_search_frame { width: 100%; min-width: 0; order: 2; }
+    .navbar_frame .navbar_top .nav_top_menu { width: 100%; justify-content: space-around; order: 3; }
+    .navbar_frame .navbar_bott .navbat_bott_menu_box { width: 100%; }
+    .navbar_frame .navbat_bott_menu_box .navbar_route_menu { gap: 12px; }
+    .navbar_frame .navbar_bott .sorting_menu { display: none; }
+    .header_frame .container { flex-direction: column; align-items: stretch; }
+    .header_frame .container .header_left, .header_frame .container .header_right { width: 100%; }
+    .container .event_product_wrapper { width: calc(100% - 310px); }
+    .container .event_content_box { width: 280px; }
+}
+
+@media (max-width: 620px) {
+    .container, .navbar_frame .container, .header_frame .container, .footer_frame .container { width: calc(100% - 28px); }
+    .navbar_frame .navbat_bott_menu_box .navbar_route_menu { width: 100%; flex-wrap: wrap; justify-content: center; }
+    .navbar_frame .navbar_route_menu a { font-size: 13px; }
+    .home_page .header_frame { height: auto; padding: 24px 0; }
+    .header_frame .container .header_left, .header_frame .container .header_right { width: 100%; }
+    .header_frame .container .header_left { height: 300px; }
+    .container .event_product_wrapper { width: 100%; }
+    .home_page .event_frame { height: auto; min-height: 0; padding: 28px 0; }
+    .event_frame .container { flex-direction: column; gap: 24px; }
+    .container .event_content_box { width: 100%; }
+    .container .event_product_wrapper { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+    .container .event_product_wrapper .small_product_box { width: 100%; }
+    .container .product_box { width: calc((100% - 12px) / 2); }
 }
 .footer_frame .footer_bottom .footer_bottom .footer_bottom_right{
     display: flex;
@@ -1410,7 +1462,7 @@ flex-direction: column;
    flex-direction: row;
     box-sizing: border-box;
     border: 1px solid  rgb(234,234,234);
-    background: rgb (255 ,255 ,255);
+    background: rgb(255, 255, 255);
 }
 .footer_frame .footer_bottom .footer_bottom_right .footer_select_box span{
     .footer_frame{
@@ -1427,7 +1479,7 @@ flex-direction: column;
     color: rgba(4, 30, 66, 1);
     margin-bottom: 30px;
     font-family: "Jost";
-    font-style: Medium;
+    font-style: normal;
     font-size: 18px;
     font-weight: 500;
     line-height: 26px;
@@ -1462,7 +1514,7 @@ flex-direction: column;
     color: rgba(4, 30, 66, 1);
 
     font-family: "Jost";
-    font-style: Medium;
+    font-style: normal;
     font-size: 15px;
     font-weight: 500;
     line-height: 22px;
@@ -1474,7 +1526,7 @@ flex-direction: column;
     color: rgba(4, 30, 66, 1);
 
     font-family: "Jost";
-    font-style: Regular;
+    font-style: normal;
     font-size: 15px;
     font-weight: 400;
     line-height: 22px;
@@ -1490,7 +1542,7 @@ flex-direction: column;
     color: rgba(4, 30, 66, 1);
 
     font-family: "Jost";
-    font-style: Regular;
+    font-style: normal;
     font-size: 14px;
     font-weight: 400;
     margin-bottom: 20px;
@@ -1519,7 +1571,7 @@ flex-direction: column;
     color: rgba(4, 30, 66, 1);
 
     font-family: "Jost";
-    font-style: Regular;
+    font-style: normal;
     font-size: 14px;
     font-weight: 400;
     line-height: 15px;
@@ -1555,7 +1607,7 @@ flex-direction: column;
     color: rgba(4, 30, 66, 1);
 
     font-family: "Jost";
-    font-style: Regular;
+    font-style: normal;
     font-size: 14px;
     font-weight: 400;
     line-height: 40px;
