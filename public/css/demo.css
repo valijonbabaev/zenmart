@@ -71,7 +71,7 @@ main { flex: 1; }
 .button:disabled { opacity: .5; cursor: not-allowed; transform: none; }
 
 .hero { min-height: 330px; margin: 28px 0 22px; display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(260px, .8fr); gap: 18px; }
-.hero-main { min-height: 330px; position: relative; overflow: hidden; display: flex; align-items: center; padding: 42px 52px; border-radius: 8px; background: #e9edff url("/public/images/icons/header_bg.svg") center/cover no-repeat; }
+.hero-main { min-height: 330px; position: relative; overflow: hidden; display: flex; align-items: center; padding: 42px 52px; border-radius: 8px; background: #e9edff url("../images/icons/header_bg.svg") center/cover no-repeat; }
 .hero-copy { max-width: 430px; position: relative; z-index: 1; }
 .eyebrow { display: inline-block; margin-bottom: 10px; color: var(--purple); font-size: 13px; font-weight: 700; letter-spacing: .11em; text-transform: uppercase; }
 .hero h1 { max-width: 430px; margin: 0 0 12px; font-size: clamp(32px, 4vw, 48px); line-height: 1.04; font-weight: 600; }
@@ -218,7 +218,7 @@ main { flex: 1; }
 .order-history th, .order-history td { padding: 12px; border-bottom: 1px solid var(--line); text-align: left; }
 .order-history th { background: var(--soft); font-size: 13px; }
 .shop-page { padding-bottom: 8px; }
-.shop-hero { min-height: 265px; margin: 22px 0 34px; position: relative; display: flex; align-items: center; overflow: hidden; border-radius: 8px; background: #f4f5f8 url("/public/images/icons/header_bg.svg") center/cover no-repeat; }
+.shop-hero { min-height: 265px; margin: 22px 0 34px; position: relative; display: flex; align-items: center; overflow: hidden; border-radius: 8px; background: #f4f5f8 url("../images/icons/header_bg.svg") center/cover no-repeat; }
 .shop-hero-copy { max-width: 520px; padding: 34px 44px; position: relative; z-index: 1; }
 .shop-hero h1 { max-width: 480px; margin: 0 0 10px; font-size: clamp(30px, 3.2vw, 43px); line-height: 1.08; }
 .shop-hero p { max-width: 390px; margin: 0 0 18px; color: var(--muted); }
