@@ -105,6 +105,8 @@ main { flex: 1; }
 .home-promo-strip small { margin-top: 4px; color: rgb(255 255 255 / 82%); }
 .home-promo-cta { display: inline-flex; align-items: center; gap: 12px; white-space: nowrap; font-weight: 600; }
 .home-promo-cta b { width: 34px; height: 34px; display: grid; place-items: center; border-radius: 50%; background: var(--yellow); color: var(--ink); }
+.product-card .product-image { position: relative; max-height: 210px; overflow: clip !important; isolation: isolate; }
+.product-card .product-image img { display: block; max-height: 100%; object-fit: contain; }
 
 .category-grid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 14px; }
 .category-card { padding: 20px 12px; display: grid; justify-items: center; gap: 10px; border: 1px solid var(--line); border-radius: 7px; background: var(--white); font-weight: 600; text-align: center; transition: box-shadow .15s, transform .15s; }
