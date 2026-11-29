@@ -23,8 +23,6 @@ img { display: block; max-width: 100%; }
 .sr-only { position: absolute !important; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
 .site-wrap { min-height: 100vh; display: flex; flex-direction: column; }
 .shell { width: min(1320px, calc(100% - 48px)); margin-inline: auto; }
-/* Keep the existing home page layout stable while completing its promo block. */
-.home_page .event_frame { margin-top: 90px; width: 100%; }
 
 .site-header { background: var(--purple); color: var(--white); }
 .header-main { min-height: 88px; display: grid; grid-template-columns: 150px minmax(280px, 1fr) auto; align-items: center; gap: 32px; }
@@ -107,6 +105,72 @@ main { flex: 1; }
 .home-promo-cta b { width: 34px; height: 34px; display: grid; place-items: center; border-radius: 50%; background: var(--yellow); color: var(--ink); }
 .product-card .product-image { position: relative; max-height: 210px; overflow: clip !important; isolation: isolate; }
 .product-card .product-image img { display: block; max-height: 100%; object-fit: contain; }
+
+/* Homepage follows the Pixso storefront composition and its original product art. */
+.hero { grid-template-columns: minmax(0, 1.55fr) minmax(280px, .82fr); }
+.hero-main { color: #fff; background: #1746c7 url("../images/icons/header_bg.svg") center/cover no-repeat; }
+.hero-copy .eyebrow { color: #ffd45e; }
+.hero h1 { text-transform: capitalize; }
+.hero p { color: rgb(255 255 255 / 88%); }
+.hero-promo { min-height: 156px; }
+.hero-promo:nth-child(2) { background: #f4f5f8; }
+.hero-promo img { flex: 0 0 82px; width: 82px; height: 82px; }
+.hero-promo:nth-child(2) img { width: 94px; height: 86px; }
+.home-category-section .section-title-row, .home-product-section .section-title-row, .home-headphones .section-title-row { align-items: center; margin: 20px 0 16px; }
+.home-category-section .section-title-row h2, .home-product-section .section-title-row h2, .home-headphones .section-title-row h2 { font-size: 20px; }
+.home-category-section { padding: 18px 0 4px; }
+.category-grid { gap: 13px; }
+.category-card { min-height: 136px; padding: 16px 12px; border-color: transparent; box-shadow: 0 2px 12px rgb(4 30 66 / 7%); font-size: 13px; line-height: 1.35; }
+.category-card img { width: 58px; height: 58px; }
+.home-product-section { padding: 8px 0 18px; }
+.home-product-section .section-title-row { margin-top: 10px; }
+.home-product-section .eyebrow { display: none; }
+.home-product-section .product-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
+.home-product-section .product-card { border-color: transparent; border-radius: 0; box-shadow: none; }
+.home-product-section .product-card:hover { box-shadow: 0 5px 18px rgb(4 30 66 / 8%); }
+.home-product-section .product-image { height: 166px; padding: 10px; }
+.home-product-section .product-card .product-image img { max-width: 100%; max-height: 100%; }
+.home-product-section .product-copy { padding: 8px 10px 12px; }
+.home-product-section .product-name { min-height: 42px; font-size: 13px; line-height: 1.35; }
+.home-product-section .rating { font-size: 11px; }
+.home-product-section .rating small { font-size: 10px; }
+.home-product-section .product-actions .button { min-height: 32px; font-size: 12px; }
+.home-product-section#tv-home-theater .product-grid { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+.home-shipping-note { margin: 6px 0 22px; padding: 13px 20px; background: #eaf0ff; color: #3453aa; font-size: 13px; text-align: center; }
+.home-shipping-note a { text-decoration: underline; }
+.home-headphones { padding: 6px 0 24px; }
+.headphone-showcase { display: grid; grid-template-columns: 1fr 1fr; gap: 15px; }
+.headphone-feature { min-height: 284px; position: relative; overflow: hidden; display: flex; align-items: center; padding: 24px; background: #f2f3f6; }
+.headphone-feature > div { position: relative; z-index: 1; display: grid; gap: 6px; }
+.headphone-feature > div span { font-size: 12px; color: var(--muted); }
+.headphone-feature > div strong { max-width: 180px; font-size: 22px; line-height: 1.15; }
+.headphone-feature > div b { margin-top: 5px; color: var(--purple); font-size: 13px; }
+.headphone-feature > img { width: 58%; height: 92%; position: absolute; right: 0; bottom: 0; object-fit: contain; }
+.headphone-types { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.headphone-type { min-width: 0; min-height: 136px; padding: 13px; display: flex; align-items: center; justify-content: space-between; gap: 8px; background: #f4f5f8; }
+.headphone-type > span { min-width: 0; display: grid; gap: 3px; }
+.headphone-type strong { font-size: 14px; line-height: 1.2; }
+.headphone-type small { color: var(--muted); font-size: 11px; }
+.headphone-type img { flex: 0 1 46%; width: 46%; max-width: 112px; height: 76px; object-fit: contain; }
+.home-deals { width: 100vw; min-height: 410px; margin: 26px 0 0; margin-left: calc(50% - 50vw); padding: 38px max(24px, calc((100vw - 1320px) / 2)); display: grid; grid-template-columns: 275px minmax(0, 1fr); align-items: center; gap: 26px; background: #2349c9 url("../images/icons/event_bg.png") center/cover no-repeat; }
+.home-deal-copy { color: #fff; }
+.home-deal-copy h2 { margin: 0; font-size: 28px; font-weight: 500; }
+.deal-countdown { margin: 20px 0 24px; display: flex; gap: 15px; }
+.deal-countdown span { display: grid; color: #fff; font-size: 11px; }
+.deal-countdown b { font-size: 23px; font-weight: 600; }
+.home-deal-copy .button-outline { min-height: 39px; border-color: #fff; }
+.home-deal-products { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+.product-card-compact .product-image { height: 126px; padding: 9px; }
+.product-card-compact .product-copy { padding: 8px 10px 10px; }
+.product-card-compact .product-brand { font-size: 10px; }
+.product-card-compact .product-name { min-height: 36px; margin: 2px 0 5px; font-size: 11px; line-height: 1.25; }
+.product-card-compact .rating { font-size: 9px; }
+.product-card-compact .rating small { font-size: 9px; }
+.product-card-compact .price-row { margin: 5px 0; }
+.product-card-compact .price { font-size: 14px; }
+.product-card-compact .old-price { font-size: 10px; }
+.product-card-compact .product-actions .button { min-height: 28px; padding: 4px 6px; font-size: 10px; }
+.product-card-compact .icon-button { width: 30px; min-width: 30px; min-height: 30px; }
 
 .category-grid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 14px; }
 .category-card { padding: 20px 12px; display: grid; justify-items: center; gap: 10px; border: 1px solid var(--line); border-radius: 7px; background: var(--white); font-weight: 600; text-align: center; transition: box-shadow .15s, transform .15s; }
@@ -420,4 +484,17 @@ main { flex: 1; }
   .coupon-row { flex-wrap: wrap; }
   .coupon-row input { max-width: none; flex: 1; }
   .footer-grid { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 1000px) {
+  .home-product-section#tv-home-theater .product-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .home-deals { grid-template-columns: 220px minmax(0, 1fr); gap: 16px; }
+  .home-deal-products { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 720px) {
+  .home-product-section#tv-home-theater .product-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .headphone-showcase { grid-template-columns: 1fr; }
+  .headphone-feature { min-height: 235px; }
+  .home-deals { min-height: 0; grid-template-columns: 1fr; padding: 28px 20px; }
+  .home-deal-products { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .home-shipping-note { padding: 12px; }
 }
