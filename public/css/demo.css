@@ -113,7 +113,7 @@ main { flex: 1; }
 .product-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; }
 .product-card { min-width: 0; position: relative; overflow: hidden; border: 1px solid var(--line); border-radius: 7px; background: var(--white); transition: box-shadow .15s, transform .15s; }
 .product-card:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgb(4 30 66 / 9%); }
-.product-image { height: 210px; display: grid; place-items: center; padding: 18px; background: #fff; }
+.product-image { height: 210px; display: grid; place-items: center; overflow: hidden; padding: 18px; background: #fff; }
 .product-image img { width: 100%; height: 100%; object-fit: contain; }
 .product-copy { padding: 14px 16px 16px; }
 .product-brand { color: var(--muted); font-size: 12px; text-transform: uppercase; letter-spacing: .06em; }
