@@ -68,7 +68,7 @@
     outline: none;
     color: rgba(98, 105, 116, 1);
     font-family: "Jost";
-    font-style: Regular;
+    font-style: normal;
     font-size: 15px;
     font-weight: 400;
     line-height: 22px;
@@ -90,7 +90,7 @@
     outline: none;
     color: rgba(98, 105, 116, 1);
     font-family: "Jost";
-    font-style: Regular;
+    font-style: normal;
     font-size: 15px;
     font-weight: 400;
     line-height: 22px;
@@ -146,7 +146,7 @@
 .navbar_frame .box_info_box span{
     color: rgba(255, 255, 255, 1);
     font-family: "Jost";
-    font-style: Regular;
+    font-style: normal;
     font-size: 15px;
     font-weight: 400;
     line-height: 22px;
@@ -156,7 +156,7 @@
 .navbar_frame .box_info_box strong{
     color: rgba(255, 255, 255, 1);
     font-family: "Jost";
-    font-style: Regular;
+    font-style: normal;
     font-size: 15px;
     font-weight: 400;
     line-height: 22px;
@@ -176,7 +176,7 @@
     justify-content: center;
     align-items: center;
     font-family: "Jost";
-    font-style: Bold;
+    font-style: normal;
     font-size: 15px;
     font-weight: 700;
     line-height: 22px;
@@ -211,7 +211,7 @@
     color: rgba(255, 255, 255, 1);
     margin-left: 10px;
     font-family: "Jost";
-    font-style: Medium;
+    font-style: normal;
     font-size: 16px;
     font-weight: 500;
     line-height: 28px;
@@ -225,7 +225,7 @@
 }
 .navbar_frame .navbar_route_menu a{
     font-family: "Jost";
-    font-style: Medium;
+    font-style: normal;
     font-size: 16px;
     font-weight: 500;
     color: #fff;
@@ -238,7 +238,7 @@
     margin-left: 10px;
     color: rgba(255, 255, 255, 1);
     font-family: "Jost";
-    font-style: Medium;
+    font-style: normal;
     font-size: 16px;
     font-weight: 500;
 
@@ -303,7 +303,7 @@
     margin-left: 30px;
     color: rgba(4, 30, 66, 1);
     font-family: "Jost";
-    font-style: Medium;
+    font-style: normal;
     font-size: 15px;
     font-weight: 500;
     line-height: 22px;
@@ -331,7 +331,7 @@
 .container .category_top span{
     color: rgba(4, 30, 66, 1);
     font-family: "Jost";
-    font-style: Medium;
+    font-style: normal;
     font-size: 28px;
     font-weight: 500;
     line-height: 40px;
@@ -374,7 +374,7 @@
         background: rgba(0, 83, 246, 1);
         color: rgba(255, 255, 255, 1);
         font-family: "Jost";
-        font-style: Medium;
+        font-style: normal;
         font-size: 15px;
         font-weight: 500;
         line-height: 22px;
@@ -393,7 +393,7 @@
      .container  .product_content_box .product_title{
         color: #626974;
         font-family: "Jost";
-        font-style: Medium;
+        font-style: normal;
         font-size: 13px;
         font-weight: 400;
         line-height: 22px;
@@ -405,7 +405,7 @@
     margin-top: 7px;
     color: rgba(4, 30, 66, 1);
     font-family: "Jost";
-    font-style: Medium;
+    font-style: normal;
     font-size: 16px;
     font-weight: 500;
     line-height: 28px;
@@ -440,7 +440,7 @@
 .container  .price_box strong{
     color: rgba(4, 30, 66, 1);
     font-family: "Jost";
-    font-style: Medium;
+    font-style: normal;
     font-size: 18px;
     font-weight: 500;
     line-height: 26px;
@@ -451,7 +451,7 @@
     color: rgba(98, 105, 116, 1);
     margin-left: 10px;
     font-family: "Jost";
-    font-style: Regular;
+    font-style: normal;
     font-size: 14px;
     font-weight: 400;
     line-height: 22px;
@@ -499,7 +499,7 @@
     border-radius: 6px;
     color: rgba(4, 30, 66, 1);
     font-family: "Jost";
-    font-style: Medium;
+    font-style: normal;
     font-size: 13px;
     font-weight: 500;
     line-height: 22px;
@@ -541,7 +541,7 @@
     background: rgba(255, 255, 255, 1);
     color: rgba(4, 30, 66, 1);
     font-family: "Jost";
-    font-style: Medium;
+    font-style: normal;
     font-size: 15px;
     font-weight: 500;
     line-height: 22px;
@@ -579,7 +579,7 @@
 .header_frame .box_left span{
     color: rgba(0, 83, 246, 1);
     font-family: "Jost";
-    font-style: Medium;
+    font-style: normal;
     font-size: 15px;
     font-weight: 500;
     line-height: 22px;
@@ -589,7 +589,7 @@
     margin: 10px 0;
     color: rgba(4, 30, 66, 1);
     font-family: "Jost";
-    font-style: Medium;
+    font-style: normal;
     font-size: 26px;
     font-weight: 500;
     line-height: 38px;
@@ -600,7 +600,7 @@
     color: rgba(4, 30, 66, 1);
 
     font-family: "Jost";
-    font-style: Medium;
+    font-style: normal;
     font-size: 15px;
     font-weight: 500;
     line-height: 22px;
@@ -654,7 +654,7 @@
 .service_frame .service_content span{
     color: rgba(4, 30, 66, 1);
     font-family: "Jost";
-    font-style: Medium;
+    font-style: normal;
     font-size: 16px;
     font-weight: 500;
     line-height: 28px;
@@ -664,7 +664,7 @@
 .service_frame .service_content p{
     color: rgba(98, 105, 116, 1);
     font-family: "Jost";
-    font-style: Regular;
+    font-style: normal;
     font-size: 15px;
     font-weight: 400;
     line-height: 22px;
@@ -828,7 +828,7 @@ transform: scale(1.05);
         background: rgba(0, 83, 246, 1);
         color: rgba(255, 255, 255, 1);
         font-family: "Jost";
-        font-style: Medium;
+        font-style: normal;
         font-size: 15px;
         font-weight: 500;
         line-height: 22px;
@@ -852,7 +852,7 @@ transform: scale(1.05);
      .selling_product_frame  .product_content_box .product_title{
         color: #626974;
         font-family: "Jost";
-        font-style: Medium;
+        font-style: normal;
         font-size: 13px;
         font-weight: 400;
         line-height: 22px;
@@ -864,7 +864,7 @@ transform: scale(1.05);
     margin-top: 7px;
     color: rgba(4, 30, 66, 1);
     font-family: "Jost";
-    font-style: Medium;
+    font-style: normal;
     font-size: 16px;
     font-weight: 500;
     line-height: 28px;
@@ -899,7 +899,7 @@ transform: scale(1.05);
   .selling_product_frame  .price_box strong{
     color: rgba(4, 30, 66, 1);
     font-family: "Jost";
-    font-style: Medium;
+    font-style: normal;
     font-size: 18px;
     font-weight: 500;
     line-height: 26px;
@@ -910,7 +910,7 @@ transform: scale(1.05);
     color: rgba(98, 105, 116, 1);
     margin-left: 10px;
     font-family: "Jost";
-    font-style: Regular;
+    font-style: normal;
     font-size: 14px;
     font-weight: 400;
     line-height: 22px;
@@ -1045,7 +1045,7 @@ flex-direction: row;
 
 .small_product_content strong{
      font-family: "Jost";
-    font-style: Medium;
+    font-style: normal;
     font-size: 16px;
     font-weight: 500;
     line-height: 28px;
@@ -1057,7 +1057,7 @@ flex-direction: row;
     color: rgba(98, 105, 116, 1);
 
     font-family: "Jost";
-    font-style: Regular;
+    font-style: normal;
     font-size: 13px;
     font-weight: 400;
     line-height: 22px;
@@ -1149,7 +1149,7 @@ flex-direction: row;
 color: rgba(255, 255, 255, 1);
 
 font-family: "Jost";
-font-style: Medium;
+font-style: normal;
 font-size: 28px;
 font-weight: 500;
 line-height: 40px;
@@ -1268,7 +1268,7 @@ flex-direction: column;
     color: rgba(4, 30, 66, 1);
     margin-bottom: 30px;
     font-family: "Jost";
-    font-style: Medium;
+    font-style: normal;
     font-size: 18px;
     font-weight: 500;
     line-height: 26px;
@@ -1303,7 +1303,7 @@ flex-direction: column;
     color: rgba(4, 30, 66, 1);
 
     font-family: "Jost";
-    font-style: Medium;
+    font-style: normal;
     font-size: 15px;
     font-weight: 500;
     line-height: 22px;
@@ -1315,7 +1315,7 @@ flex-direction: column;
     color: rgba(4, 30, 66, 1);
 
     font-family: "Jost";
-    font-style: Regular;
+    font-style: normal;
     font-size: 15px;
     font-weight: 400;
     line-height: 22px;
@@ -1331,7 +1331,7 @@ flex-direction: column;
     color: rgba(4, 30, 66, 1);
 
     font-family: "Jost";
-    font-style: Regular;
+    font-style: normal;
     font-size: 14px;
     font-weight: 400;
     margin-bottom: 20px;
@@ -1360,7 +1360,7 @@ flex-direction: column;
     color: rgba(4, 30, 66, 1);
 
     font-family: "Jost";
-    font-style: Regular;
+    font-style: normal;
     font-size: 14px;
     font-weight: 400;
     line-height: 15px;
@@ -1396,7 +1396,7 @@ flex-direction: column;
     color: rgba(4, 30, 66, 1);
 
     font-family: "Jost";
-    font-style: Regular;
+    font-style: normal;
     font-size: 14px;
     font-weight: 400;
     line-height: 40px;
@@ -1410,7 +1410,7 @@ flex-direction: column;
    flex-direction: row;
     box-sizing: border-box;
     border: 1px solid  rgb(234,234,234);
-    background: rgb (255 ,255 ,255);
+    background: rgb(255, 255, 255);
 }
 .footer_frame .footer_bottom .footer_bottom_right .footer_select_box span{
     .footer_frame{
@@ -1427,7 +1427,7 @@ flex-direction: column;
     color: rgba(4, 30, 66, 1);
     margin-bottom: 30px;
     font-family: "Jost";
-    font-style: Medium;
+    font-style: normal;
     font-size: 18px;
     font-weight: 500;
     line-height: 26px;
@@ -1462,7 +1462,7 @@ flex-direction: column;
     color: rgba(4, 30, 66, 1);
 
     font-family: "Jost";
-    font-style: Medium;
+    font-style: normal;
     font-size: 15px;
     font-weight: 500;
     line-height: 22px;
@@ -1474,7 +1474,7 @@ flex-direction: column;
     color: rgba(4, 30, 66, 1);
 
     font-family: "Jost";
-    font-style: Regular;
+    font-style: normal;
     font-size: 15px;
     font-weight: 400;
     line-height: 22px;
@@ -1490,7 +1490,7 @@ flex-direction: column;
     color: rgba(4, 30, 66, 1);
 
     font-family: "Jost";
-    font-style: Regular;
+    font-style: normal;
     font-size: 14px;
     font-weight: 400;
     margin-bottom: 20px;
@@ -1519,7 +1519,7 @@ flex-direction: column;
     color: rgba(4, 30, 66, 1);
 
     font-family: "Jost";
-    font-style: Regular;
+    font-style: normal;
     font-size: 14px;
     font-weight: 400;
     line-height: 15px;
@@ -1555,7 +1555,7 @@ flex-direction: column;
     color: rgba(4, 30, 66, 1);
 
     font-family: "Jost";
-    font-style: Regular;
+    font-style: normal;
     font-size: 14px;
     font-weight: 400;
     line-height: 40px;
